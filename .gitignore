@@ -1,0 +1,24 @@
+# Secrets & environment
+.env
+.env.local
+
+# Local cache, personal runtime state, generated reports & build artifacts
+.cache/
+state/
+out/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Working bibliography files (keep tracked fixtures/templates in tests/)
+*.bib
+*.bib.bak
+unique_journals.txt
